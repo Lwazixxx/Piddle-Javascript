@@ -1,0 +1,14 @@
+body{
+    background-color: pink;
+    height: 100vh;
+}
+
+
+div.box {
+    background-color: rgb(255, 94, 121);
+    color: blue;
+    height: 100px;
+    width: 100px;
+    position: relative;
+}
+
